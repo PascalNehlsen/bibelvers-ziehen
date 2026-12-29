@@ -1,0 +1,12 @@
+Copyright (c) 2026 Pascal Nehlsen. All rights reserved.
+
+This repository is public so that https://bibelvers.software-mit-pascal.de can
+be served from it. No permission is granted to copy, modify, distribute or
+republish the application, its texts or its artwork.
+
+These parts are not covered by this notice and keep their own terms:
+
+- Bible text: translation by Hermann Menge (1841-1939), in the public domain.
+- Fonts Vollkorn and Schibsted Grotesk: SIL Open Font License 1.1,
+  see site/lizenzen/OFL-Vollkorn.txt and site/lizenzen/OFL-SchibstedGrotesk.txt.
+- Bundled open source packages: their own licenses, see site/lizenzen/software.txt.
