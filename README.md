@@ -27,7 +27,7 @@
 | 3D Bible | A WebGL 2 renderer written for this app, without a 3D engine: 18 turning pages, a shadow map, and a zoom that hands over from the rendered page to live text. Slow devices get a lower resolution. With reduced motion or without WebGL, the verse appears right away |
 | Bible text | 238 verses and quotes are compared word by word with the public domain Menge translation before every release |
 | Performance | 85 pre-rendered pages. Lighthouse for the start page on a simulated phone: 99 performance, 100 accessibility, 100 best practices, 100 SEO (29 December 2026) |
-| Privacy | No account, no cookies, no analytics, no requests to other hosts. What you draw and keep stays in your browser |
+| Privacy | No account, no cookies, no tracking. What you draw and keep stays in your browser. The site only counts how often it is used, see [Counting](#counting) |
 | Sharing | Story pictures (1080 × 1920) for every verse, handed to WhatsApp, Instagram or TikTok, and a link preview for every page |
 | Supply chain | Actions pinned to a SHA, least-privilege tokens, workflows audited by zizmor, updates through Dependabot with a cooldown |
 
@@ -54,11 +54,19 @@ flowchart TB
 | Data | Local storage only, there is no backend |
 | Hosting | GitHub Pages on a custom subdomain, HTTPS enforced |
 
+## Counting
+
+The site reports four moments to [Umami](https://umami.is) Cloud, each at most once per visit: opened, verse drawn, question read, share button tapped. Links from its own profiles and QR codes also say where they were placed.
+
+- It never sends the topic, the verse or the question. That is why it does without Umami's script, which reports the full address.
+- Umami recognizes visitors by IP address, browser and a salt. Every request brings a new salt, so it recognizes nobody, not even within one visit.
+- The privacy page has a switch to opt out. Browsers that send Global Privacy Control or Do Not Track are left out from the start.
+
 ## Release pipeline
 
 [`deploy.yml`](.github/workflows/deploy.yml) runs on every push to `main`. Pull requests run the checks only.
 
-1. **verify** ([`verify.mjs`](scripts/verify.mjs)): every page in the sitemap exists and has exactly one title, description, canonical address and preview picture. Every internal link resolves. No page loads anything from another host. No source maps or other stray files. Budgets for script, page, preview and total size hold.
+1. **verify** ([`verify.mjs`](scripts/verify.mjs)): every page in the sitemap exists and has exactly one title, description, canonical address and preview picture. Every internal link resolves. No page loads scripts, styles or pictures from another host. No source maps or other stray files. Budgets for script, page, preview and total size hold.
 2. **deploy:** the checked artifact goes to GitHub Pages through OIDC, without stored credentials.
 3. **smoke** ([`smoke.mjs`](scripts/smoke.mjs)): the live site has to serve exactly the files of this commit, redirect HTTP to HTTPS, answer unknown addresses with its own 404 page, set no cookies and have a certificate that is valid for at least two more weeks.
 

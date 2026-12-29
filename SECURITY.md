@@ -4,7 +4,7 @@ To report a vulnerability, please [open a private security advisory](https://git
 
 ## Scope
 
-The site is static. It has no backend, no accounts and no forms, and it sets no cookies. What a visitor draws or keeps is stored in the browser's local storage and never leaves the device.
+The site is static. It has no backend, no accounts and no forms, and it sets no cookies. What a visitor draws or keeps is stored in the browser's local storage and never leaves the device. The site counts how often it is used, but it does not report what somebody picked or read.
 
 | Risk | How it is handled |
 |---|---|
