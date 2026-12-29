@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bibelvers.software-mit-pascal.de/sitemap.xml

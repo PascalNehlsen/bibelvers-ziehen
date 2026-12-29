@@ -1,0 +1,2 @@
+# Built elsewhere: fold it in diffs and leave it out of the language statistics.
+site/** linguist-generated
