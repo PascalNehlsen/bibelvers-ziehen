@@ -26,7 +26,7 @@
 |---|---|
 | 3D Bible | A WebGL 2 renderer written for this app, without a 3D engine: 18 turning pages, a shadow map, and a zoom that hands over from the rendered page to live text. Slow devices get a lower resolution. With reduced motion or without WebGL, the verse appears right away |
 | Bible text | 238 verses and quotes are compared word by word with the public domain Menge translation before every release |
-| Performance | 85 pre-rendered pages. Lighthouse for the start page on a simulated phone: 99 performance, 100 accessibility, 100 best practices, 100 SEO (29 December 2026) |
+| Performance | 85 pre-rendered pages. Lighthouse for the start page on a simulated phone: 99 performance, 100 accessibility, 100 best practices, 100 SEO (30 December 2026) |
 | Privacy | No account, no cookies, no tracking. What you draw and keep stays in your browser. The site only counts how often it is used, see [Counting](#counting) |
 | Sharing | Story pictures (1080 × 1920) for every verse, handed to WhatsApp, Instagram or TikTok, and a link preview for every page |
 | Supply chain | Actions pinned to a SHA, least-privilege tokens, workflows audited by zizmor, updates through Dependabot with a cooldown |
