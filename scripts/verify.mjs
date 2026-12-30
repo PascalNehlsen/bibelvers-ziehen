@@ -9,7 +9,7 @@ import { gzipSync } from 'node:zlib';
 import { fileFor, ORIGIN, SITE } from './site.mjs';
 
 /** Everything else does not belong on the site, source maps included. */
-const FILE_TYPES = new Set(['.css', '.html', '.ico', '.js', '.json', '.png', '.ttf', '.txt', '.webmanifest', '.webp', '.xml']);
+const FILE_TYPES = new Set(['.css', '.html', '.ico', '.jpg', '.js', '.json', '.png', '.ttf', '.txt', '.webmanifest', '.webp', '.xml']);
 
 /** Must exist, but stay out of search results and the sitemap. */
 const UNLISTED = ['/impressum', '/datenschutz', '/gemerkt'];

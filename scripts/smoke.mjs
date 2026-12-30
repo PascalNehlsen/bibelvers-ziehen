@@ -17,7 +17,7 @@ const PATIENCE = 3 * 60 * 1000;
 const [script] = (await readdir(join(SITE, '_expo/static/js/web'))).filter((name) => name.endsWith('.js'));
 const targets = [
   ...PAGES.map((path) => [path, fileFor(path)]),
-  ...[`_expo/static/js/web/${script}`, 'vorschau/start.png', 'sitemap.xml', 'manifest.webmanifest'].map((file) => [`/${file}`, file]),
+  ...[`_expo/static/js/web/${script}`, 'vorschau/vers-2027.jpg', 'sitemap.xml', 'manifest.webmanifest'].map((file) => [`/${file}`, file]),
 ];
 
 const get = (url) => fetch(url, { redirect: 'manual', cache: 'no-store', signal: AbortSignal.timeout(20_000) });

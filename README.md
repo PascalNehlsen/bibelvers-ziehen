@@ -104,4 +104,4 @@ Found a mistake in a text, or a verse that is quoted out of context? Please [ope
 
 © 2026 Pascal Nehlsen. All rights reserved, see [LICENSE](LICENSE).
 
-The Bible text is Hermann Menge's translation, which is in the public domain. The fonts Vollkorn and Schibsted Grotesk are licensed under the SIL Open Font License. Their licenses and those of the bundled open source packages are in [`site/lizenzen/`](site/lizenzen).
+The Bible text is Hermann Menge's translation, which is in the public domain. The photo of the [Bible from 1763](https://archive.org/details/bibliadasistdieh00unkn) is courtesy of the John Carter Brown Library, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Edited: both pages in one picture, with other colors, sunlight and shade. The fonts Vollkorn and Schibsted Grotesk are licensed under the SIL Open Font License. Their licenses and those of the bundled open source packages are in [`site/lizenzen/`](site/lizenzen).
